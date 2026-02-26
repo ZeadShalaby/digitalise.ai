@@ -36,7 +36,6 @@ class SettingService
     public function getSection(string $key)
     {
         $value = $this->get($key);
-
         return is_string($value) ? json_decode($value, true) : $value;
     }
 
@@ -63,12 +62,8 @@ class SettingService
     public function uploadSettingImages($setting, $images)
     {
         foreach ($images as $index => $image) {
-            $media = $setting->addMedia($image)
+            $setting->addMedia($image)
                 ->toMediaCollection('images');
-            // if ($index === count($images) - 1) {
-            //     $media->setCustomProperty('is_main', true);
-            //     $media->save();
-            // }
         }
     }
 
