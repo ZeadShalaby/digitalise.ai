@@ -36,23 +36,9 @@
                             App Landing Page
                         </a>
                     </li>
-                    <li class="nav-item"><a class="nav-link {{ activeRoute(route('landing-pages.software')) }}"
-                            href="{{ route('landing-pages.software') }}">Software Landing Page</a></li>
-                </ul>
+                                  </ul>
             </li>
-            <li class="nav-item"><a class="nav-link {{ activeRoute(route('landing-pages.about')) }}"
-                    href="{{ route('landing-pages.about') }}">About Us</a></li>
-            <li class="nav-item"><a class="nav-link {{ activeRoute(route('landing-pages.feature')) }}"
-                    href="{{ route('landing-pages.feature') }}">Features</a></li>
-            <li class="nav-item"><a class="nav-link {{ activeRoute(route('landing-pages.pricing')) }}"
-                    href="{{ route('landing-pages.pricing') }}">Pricing</a></li>
-            <li class="nav-item d-xl-none"><a class="nav-link {{ activeRoute(route('landing-pages.blog')) }}"
-                    href="{{ route('landing-pages.blog') }}">Blog</a></li>
-            <li class="nav-item d-xl-none"><a class="nav-link {{ activeRoute(route('landing-pages.faq')) }}"
-                    href="{{ route('landing-pages.faq') }}">Faq</a></li>
-            <li class="nav-item d-xl-none"><a class="nav-link {{ activeRoute(route('landing-pages.contact')) }}"
-                    href="{{ route('landing-pages.contact') }}">Contact Us</a></li>
-        </ul>
+                  </ul>
     </div> <!-- container-fluid.// -->
 </nav>
 <!-- Sidebar Menu End -->

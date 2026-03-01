@@ -16,13 +16,9 @@
                     <a class="nav-link menu-arrow justify-content-start" href="#" data-bs-toggle="collapse" role="button" aria-expanded="false" aria-controls="homeData">Home</a>
                     <ul class="iq-header-sub-menu list-unstyled collapse" id="homeData">
                        <li class="nav-item"><a class="nav-link {{activeRoute(route('landing-pages.index'))}}" href="{{route('landing-pages.index')}}"> App Landing Page </a></li>
-                       <li class="nav-item"><a class="nav-link {{activeRoute(route('landing-pages.software'))}}" href="{{route('landing-pages.software')}}">Software Landing Page</a></li>
                     </ul>
                 </li>
-                <li class="nav-item"><a class="nav-link {{activeRoute(route('landing-pages.about'))}}" href="{{route('landing-pages.about')}}">About Us</a></li>
-                <li class="nav-item"><a class="nav-link {{activeRoute(route('landing-pages.feature'))}}" href="{{route('landing-pages.feature')}}">Features</a></li>
-                <li class="nav-item"><a class="nav-link {{activeRoute(route('landing-pages.pricing'))}}" href="{{route('landing-pages.pricing')}}">Pricing</a></li>
-            </ul>
+                         </ul>
              <a href="{{route('landing-pages.index')}}" class="navbar-brand order-first order-md-0 mx-0 d-flex">
                 <svg class="icon-30 text-primary"  width="30" viewBox="0 0 30 30" fill="none" xmlns="http://www.w3.org/2000/svg">
                     <rect x="-0.757324" y="19.2427" width="28" height="4" rx="2" transform="rotate(-45 -0.757324 19.2427)" fill="currentColor"/>
@@ -33,10 +29,7 @@
                 <h5 class="logo-title ms-3 text-white">{{env('APP_NAME')}}</h5>
             </a>
             <ul class=" navbar-nav ">
-                <li class="nav-item"><a class="nav-link {{activeRoute(route('landing-pages.blog'))}}" href="{{route('landing-pages.blog')}}"> Blog </a></li>
-                <li class="nav-item"><a class="nav-link {{activeRoute(route('landing-pages.faq'))}}" href="{{route('landing-pages.faq')}}"> Faq </a></li>
-                <li class="nav-item"><a class="nav-link {{activeRoute(route('landing-pages.contact'))}}" href="{{route('landing-pages.contact')}}"> Contact Us </a></li>
-            </ul>
+                           </ul>
         </div>
     </div>
 </nav>

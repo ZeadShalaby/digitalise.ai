@@ -78,4 +78,13 @@ class SettingService
             }
         }
     }
+
+
+    public function toggle(string $key)
+    {
+        $currentValue = $this->get($key, '0');
+        $newValue = $currentValue === '1' ? '0' : '1';
+        return $this->set($key, $newValue);
+    }
+    
 }

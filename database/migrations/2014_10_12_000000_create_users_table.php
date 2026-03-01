@@ -24,6 +24,8 @@ class CreateUsersTable extends Migration
             $table->string('user_type')->default('user');
             $table->string('password');
             $table->string('status')->default('pending');
+            $table->boolean('notifications_enabled')->default(true);
+            $table->boolean('email_enabled')->default(true);
             $table->rememberToken();
             $table->timestamps();
         });

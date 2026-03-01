@@ -76,14 +76,7 @@
                     </ul>
                 </li>
             </ul>
-            <ul class=" navbar-nav  align-items-center navbar-list d-none d-xl-flex">
-                <li class="nav-item"><a class="nav-link {{ activeRoute(route('landing-pages.blog')) }}"
-                        href="{{ route('landing-pages.blog') }}"> Blog </a></li>
-                <li class="nav-item"><a class="nav-link {{ activeRoute(route('landing-pages.faq')) }}"
-                        href="{{ route('landing-pages.faq') }}"> Faq </a></li>
-                <li class="nav-item"><a class="nav-link {{ activeRoute(route('landing-pages.contact')) }}"
-                        href="{{ route('landing-pages.contact') }}"> Contact Us </a></li>
-            </ul>
+           
         </div>
     </div>
 </nav>

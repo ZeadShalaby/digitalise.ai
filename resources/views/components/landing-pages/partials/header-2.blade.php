@@ -50,8 +50,8 @@
                         data-bs-toggle="dropdown" aria-expanded="false">
                         <svg class="icon-20" width="20" viewBox="0 0 24 24" fill="none"
                             xmlns="http://www.w3.org/2000/svg">
-                            <circle cx="11.7669" cy="11.7666" r="8.98856" stroke="currentColor"
-                                stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></circle>
+                            <circle cx="11.7669" cy="11.7666" r="8.98856" stroke="currentColor" stroke-width="1.5"
+                                stroke-linecap="round" stroke-linejoin="round"></circle>
                             <path d="M18.0186 18.4851L21.5426 22" stroke="currentColor" stroke-width="1.5"
                                 stroke-linecap="round" stroke-linejoin="round"></path>
                         </svg>
@@ -67,8 +67,8 @@
                                         <circle cx="11.7669" cy="11.7666" r="8.98856" stroke="currentColor"
                                             stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
                                         </circle>
-                                        <path d="M18.0186 18.4851L21.5426 22" stroke="currentColor"
-                                            stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path>
+                                        <path d="M18.0186 18.4851L21.5426 22" stroke="currentColor" stroke-width="1.5"
+                                            stroke-linecap="round" stroke-linejoin="round"></path>
                                     </svg>
                                 </span>
                             </div>
@@ -115,23 +115,8 @@
                                         App Landing Page
                                     </a>
                                 </li>
-                                <li class="nav-item"><a
-                                        class="nav-link {{ activeRoute(route('landing-pages.software')) }}"
-                                        href="{{ route('landing-pages.software') }}">Software Landing Page</a></li>
                             </ul>
                         </li>
-                        <li class="nav-item"><a class="nav-link {{ activeRoute(route('landing-pages.about')) }}"
-                                href="{{ route('landing-pages.about') }}">About Us</a></li>
-                        <li class="nav-item"><a class="nav-link {{ activeRoute(route('landing-pages.feature')) }}"
-                                href="{{ route('landing-pages.feature') }}">Features</a></li>
-                        <li class="nav-item"><a class="nav-link {{ activeRoute(route('landing-pages.pricing')) }}"
-                                href="{{ route('landing-pages.pricing') }}">Pricing</a></li>
-                        <li class="nav-item"><a class="nav-link {{ activeRoute(route('landing-pages.blog')) }}"
-                                href="{{ route('landing-pages.blog') }}">Blog</a></li>
-                        <li class="nav-item"><a class="nav-link {{ activeRoute(route('landing-pages.faq')) }}"
-                                href="{{ route('landing-pages.faq') }}">Faq</a></li>
-                        <li class="nav-item"><a class="nav-link {{ activeRoute(route('landing-pages.contact')) }}"
-                                href="{{ route('landing-pages.contact') }}">Contact Us</a></li>
                     </ul>
                 </div>
                 <!-- container-fluid.// -->

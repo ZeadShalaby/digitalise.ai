@@ -277,30 +277,7 @@
                 </div>
                 <div class="overflow-hidden slider-circle-btn mt-5" id="app-slider">
                     <ul class="p-0 m-0 swiper-wrapper list-inline">
-                        <li class="swiper-slide card-slide card overflow-hidden">
-                            <x-landing-pages.widgets.blog blogImage="home-1/04.webp"
-                                blogTitle="The Shaping the futures, part by part." blogText="Video" />
-                        </li>
-                        <li class="swiper-slide card-slide card overflow-hidden">
-                            <x-landing-pages.widgets.blog blogImage="home-1/05.webp"
-                                blogTitle="Technology that unwinds your potential." blogText="Video" />
-                        </li>
-                        <li class="swiper-slide card-slide card overflow-hidden">
-                            <x-landing-pages.widgets.blog blogImage="home-1/06.webp"
-                                blogTitle="Generating the best online environment." blogText="Video" />
-                        </li>
-                        <li class="swiper-slide card-slide card overflow-hidden">
-                            <x-landing-pages.widgets.blog blogImage="home-1/04.webp"
-                                blogTitle="The Shaping the futures, part by part." blogText="Video" />
-                        </li>
-                        <li class="swiper-slide card-slide card overflow-hidden">
-                            <x-landing-pages.widgets.blog blogImage="home-1/05.webp"
-                                blogTitle="Technology that unwinds your potential." blogText="Video" />
-                        </li>
-                        <li class="swiper-slide card-slide card overflow-hidden">
-                            <x-landing-pages.widgets.blog blogImage="home-1/06.webp"
-                                blogTitle="Generating the best online environment." blogText="Video" />
-                        </li>
+                      
                     </ul>
                     <div class="swiper-button swiper-button-next"></div>
                     <div class="swiper-button swiper-button-prev"></div>
